@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>18 ganchos extras · Nutrition Studio</title>
+<meta name="description" content="18 modelos de gancho pra nutricionistas completarem com temas do próprio nicho.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --espresso-50:#F7F2EE;--espresso-100:#EDE3DB;--espresso-200:#DAC7B8;--espresso-300:#C1A691;--espresso-600:#6B4F3C;--espresso-700:#5A4232;--espresso-800:#45342A;--espresso-900:#342A22;--espresso-950:#221B16;
+  --rosa-100:#FBE3E8;--rosa-200:#F3C3CE;--rosa-600:#B4475F;--rosa-800:#7C2B3D;
+  --butter-50:#FDFAEF;--butter-100:#FAF3DA;--butter-200:#F4E7B8;--butter-300:#ECD78F;--butter-800:#604B1D;
+  --terracota-300:#DCA586;--terracota-500:#B8734F;--terracota-600:#9C5D3E;--terracota-50:#FBF4EF;--terracota-200:#EBC9B4;
+  --areia-50:#FCFBF8;--areia-100:#F9F7F2;--areia-200:#F1EDE4;--areia-300:#E4DFD3;--areia-500:#A39B8C;--areia-600:#736C60;--areia-700:#5F5A50;
+  --fundo:var(--butter-50);--fundo-2:var(--espresso-50);--fundo-3:#FFFDF8;
+  --tinta:var(--espresso-950);--tinta-2:var(--areia-700);--tinta-3:var(--areia-600);--tinta-clara:var(--areia-100);
+  --destaque:var(--espresso-900);--acento:var(--terracota-500);--acento-texto:var(--terracota-600);
+  --linha:var(--espresso-100);--linha-forte:var(--espresso-300);
+  --fonte-titulo:"Playfair Display",Georgia,serif;
+  --fonte-texto:"Jost","Futura","Century Gothic",system-ui,sans-serif;
+  --margem:clamp(16px,4vw,48px);
+  --mola:cubic-bezier(0.2,0,0,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:400 1.0625rem/1.6 var(--fonte-texto)}
+.wrap{max-width:52rem;margin:0 auto;padding:0 var(--margem)}
+.rotulo{font:500 .875rem/1.2 var(--fonte-texto);letter-spacing:.22em;text-transform:uppercase}
+h1,h2,h3{font-family:var(--fonte-titulo);font-weight:400;letter-spacing:-.01em;margin:0}
+em{font-style:italic}
+
+/* topo */
+body>header{position:relative;overflow:hidden;background:var(--espresso-900);color:var(--tinta-clara);padding:48px 0 88px;text-align:center}
+body>header::before{content:"18";position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);font:600 clamp(14rem,40vw,30rem)/1 var(--fonte-titulo);color:var(--espresso-800);letter-spacing:-.04em;pointer-events:none}
+body>header .wrap{position:relative}
+.logo svg{display:block;height:34px;width:auto;margin:0 auto}
+h1{font-weight:500;font-size:clamp(2.75rem,1.5rem + 5vw,5.25rem);line-height:1.02;letter-spacing:-.02em;margin:72px auto 0;max-width:14ch}
+h1 em{font-style:italic;color:var(--butter-200)}
+.lide{display:inline-block;margin:32px 0 0;padding:10px 18px;background:var(--butter-200);color:var(--espresso-950);font:500 clamp(1rem,.9rem + .4vw,1.1875rem)/1.3 var(--fonte-texto);letter-spacing:.04em;border-radius:2px;transform:rotate(-1.2deg)}
+
+/* como usar */
+.como{padding:64px 0 24px}
+.como h2{font-size:clamp(2rem,1.5rem + 2vw,3rem);line-height:1.1;margin-bottom:8px}
+.como h2 em{color:var(--acento)}
+.como>.wrap>p{color:var(--tinta-2);margin:0 0 28px;max-width:40rem;font-size:1.1875rem}
+.passos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.passos li{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:22px 24px;background:var(--fundo-3);border:1px solid var(--linha);border-radius:10px}
+.passos .n{font:500 2.5rem/1 var(--fonte-titulo);color:var(--acento)}
+.passos b{display:block;font-weight:500;font-size:1.25rem;line-height:1.3;margin-bottom:6px}
+.passos span{color:var(--tinta-2);font-size:1.0625rem;line-height:1.6}
+.passos span+span{display:block;margin-top:8px}
+.passos li:nth-child(5){grid-column:1/-1;background:var(--rosa-100);border-color:var(--rosa-200);border-left:6px solid var(--rosa-600)}
+.passos li:nth-child(5){grid-template-columns:1fr;justify-items:center;text-align:center;gap:6px}
+.passos li:nth-child(5) .n{color:var(--rosa-600)}
+.passos li:nth-child(5) span{color:var(--espresso-900)}
+.selo{display:inline-block;font:600 .75rem/1 var(--fonte-texto);letter-spacing:.16em;text-transform:uppercase;background:var(--rosa-600);color:#fff;padding:5px 9px;border-radius:2px;margin-bottom:8px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 40px;perspective:1200px}
+.vira{position:relative;height:9.5rem;padding:0;border:0;background:none;cursor:pointer;font:inherit;color:inherit;transform-style:preserve-3d;transition:transform 500ms var(--mola)}
+.vira[aria-pressed=true]{transform:rotateY(180deg)}
+.frente,.verso{position:absolute;inset:0;border-radius:10px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;padding:18px}
+.frente{background:var(--frente);color:var(--frente-tinta);justify-content:space-between;align-items:flex-start;text-align:left}
+.frente b{font:500 clamp(1.5rem,1.2rem + 1vw,1.875rem)/1.1 var(--fonte-titulo)}
+.frente small{font:500 .8125rem/1 var(--fonte-texto);letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:8px;opacity:.9}
+.frente small::after{content:"↻";font-size:1rem;letter-spacing:0}
+.verso{transform:rotateY(180deg);background:var(--fundo-3);border:1px solid var(--linha);border-top:4px solid var(--frente);text-align:left;font-size:1.0625rem;line-height:1.45;color:var(--tinta);justify-content:center}
+.verso b{display:block;font:500 .8125rem/1.3 var(--fonte-texto);letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2);margin-bottom:8px}
+@media (max-width:760px){.cats{grid-template-columns:1fr 1fr}.vira{height:10.5rem}.verso{font-size:.9875rem;padding:14px}}
+[data-c="Alcance"]{--cor:var(--butter-300);--cor-f:var(--butter-100);--frente:var(--butter-300);--frente-tinta:var(--espresso-950)}
+[data-c="Confiança"]{--cor:var(--espresso-600);--cor-f:var(--espresso-100);--frente:var(--espresso-600);--frente-tinta:var(--areia-100)}
+[data-c="Conexão"]{--cor:var(--terracota-500);--cor-f:var(--terracota-50);--frente:var(--terracota-600);--frente-tinta:var(--areia-100)}
+[data-c="Convite"]{--cor:var(--espresso-950);--cor-f:var(--espresso-200);--frente:var(--espresso-950);--frente-tinta:var(--butter-200)}
+.obs{margin:32px 0 0;padding:20px 24px;background:var(--fundo-2);border-left:2px solid var(--acento);border-radius:2px}
+.obs b{display:block;font:500 .875rem/1.3 var(--fonte-texto);letter-spacing:.12em;text-transform:uppercase;color:var(--acento-texto);margin-bottom:6px}
+.obs{border-radius:10px;padding:24px 28px}
+.obs p{margin:0;font-size:1.0625rem;line-height:1.65}
+
+/* abas */
+.abas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:48px}
+.aba{font:500 clamp(1.25rem,1rem + 1vw,1.75rem)/1.15 var(--fonte-titulo);min-height:76px;padding:12px 20px;border:2px solid var(--espresso-900);border-radius:10px;background:var(--fundo-3);color:var(--espresso-900);cursor:pointer;transition:background 150ms var(--mola)}
+.aba[aria-selected=true]{background:var(--espresso-900);color:var(--butter-200)}
+#t-bonus{border-color:var(--rosa-600);color:var(--rosa-800);background:var(--rosa-100)}
+#t-bonus[aria-selected=true]{background:var(--rosa-600);color:#fff}
+.aba .bonus{font-style:italic}
+
+/* ferramentas */
+.ferr{position:sticky;top:0;z-index:5;background:var(--fundo);border-bottom:1px solid var(--linha);padding:14px 0}
+.linha{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.linha+.linha{margin-top:10px}
+input[type=search]{font:inherit;font-size:.9375rem;height:44px;padding:0 12px;border:1px solid var(--linha-forte);border-radius:2px;background:var(--fundo-3);color:var(--tinta);flex:1 1 220px;min-width:0}
+.chip{font:500 .875rem/1 var(--fonte-texto);height:36px;padding:0 14px;border-radius:2px;border:1px solid var(--butter-300);background:var(--butter-100);color:var(--espresso-900);cursor:pointer;transition:background 150ms var(--mola)}
+.chip[aria-pressed=true]{background:var(--espresso-900);border-color:var(--espresso-900);color:var(--tinta-clara)}
+.chip.fmt{border-color:var(--linha);background:var(--fundo-3);color:var(--tinta-2)}
+.chip.fmt[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--tinta-clara)}
+.chk{display:flex;gap:8px;align-items:center;font-size:.9375rem;color:var(--tinta-2);cursor:pointer}
+.chk input{width:18px;height:18px;accent-color:var(--espresso-900)}
+.prog{display:flex;align-items:center;gap:12px;font-size:.875rem;color:var(--tinta-2)}
+.barra{flex:1;height:4px;background:var(--areia-300);border-radius:2px;overflow:hidden;min-width:80px}
+.barra i{display:block;height:100%;width:0;background:var(--espresso-900);transition:width 250ms var(--mola)}
+.limpa{font:inherit;font-size:.875rem;background:none;border:0;color:var(--acento-texto);text-decoration:underline;cursor:pointer;padding:4px 0;margin-left:auto}
+
+/* lista */
+main{padding:24px 0 64px}
+.largo{max-width:76rem}
+.pags{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 20px}
+.pags .chip{height:56px;font-size:1.0625rem;letter-spacing:.04em;border-radius:10px;border:2px solid var(--espresso-900);background:var(--fundo-3);color:var(--espresso-900)}
+.pags .chip[aria-pressed=true]{background:var(--espresso-900);color:var(--butter-200)}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.mini{display:flex;flex-direction:column;gap:10px;text-align:left;font:inherit;color:inherit;background:var(--fundo-3);border:1px solid var(--linha);border-top:4px solid var(--cor,var(--linha));border-radius:10px;padding:16px 16px 14px;cursor:pointer;transition:transform 150ms var(--mola),box-shadow 150ms var(--mola)}
+.mini:hover{transform:translateY(-2px);box-shadow:0 6px 18px -10px rgba(52,42,34,.35)}
+.mini.usada{opacity:.55}
+.mini .topo{display:flex;justify-content:space-between;align-items:center;font:500 .8125rem/1 var(--fonte-texto);letter-spacing:.1em;color:var(--tinta-3)}
+.mini .topo i{font-style:normal;letter-spacing:.04em;color:var(--espresso-900)}
+.mini h3{font-weight:500;font-size:1.1875rem;line-height:1.25}
+.mini p{margin:0;font-size:.9375rem;line-height:1.5;color:var(--tinta-2);flex:1}
+.mini .ver{font:500 .8125rem/1 var(--fonte-texto);letter-spacing:.1em;text-transform:uppercase;color:var(--acento-texto)}
+.mais{margin-top:20px}
+.mais .acao{width:100%;height:60px;border-radius:10px;border:0;background:var(--terracota-600);color:#fff;font-size:1rem;letter-spacing:.1em}
+.mais .acao:hover{background:var(--terracota-500)}
+.mais{margin-bottom:24px}
+.mais .acao[hidden]{display:none}
+dialog{width:min(40rem,calc(100% - 24px));max-height:calc(100dvh - 48px);border:0;border-top:6px solid var(--cor,var(--acento));border-radius:12px;padding:24px;background:var(--fundo-3);color:var(--tinta)}
+dialog::backdrop{background:rgba(34,27,22,.55)}
+.det-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.fecha{border:0;background:none;font-size:1.25rem;cursor:pointer;color:var(--tinta-2);width:40px;height:40px}
+dialog h3{font-weight:500;font-size:1.625rem;line-height:1.2;margin:0 0 16px}
+.card{background:var(--fundo-3);border:1px solid var(--linha);border-left:4px solid var(--cor,var(--linha));border-radius:8px;padding:24px;margin-bottom:12px;transition:opacity 150ms var(--mola)}
+.card.usada{background:var(--fundo-2);opacity:.7}
+.num{font:500 .875rem/1 var(--fonte-texto);letter-spacing:.12em;color:var(--tinta-3)}
+.card h3{font-weight:500;font-size:1.5rem;line-height:1.2;margin:8px 0 14px}
+.por{margin:0 0 14px;padding:12px 16px;background:var(--terracota-50);border-left:2px solid var(--acento);font-size:1rem}
+.por b,.ab b{display:block;font:500 .8125rem/1.3 var(--fonte-texto);letter-spacing:.12em;text-transform:uppercase;color:var(--acento-texto);margin-bottom:2px}
+.ab{margin:0 0 16px}
+.ab b{color:var(--espresso-900);margin-bottom:6px}
+.ab ul{margin:0;padding:0 0 0 20px}
+.ab li{margin:0 0 4px;font-size:.9875rem}
+.ab li::marker{color:var(--acento)}
+.prep{margin:0 0 16px;font-size:.9375rem;color:var(--tinta-2)}
+.prep b{font-weight:500;color:var(--tinta)}
+.lacuna{background:var(--terracota-50);color:var(--acento-texto);border-bottom:1px dashed var(--acento);padding:0 2px;font-style:normal}
+.pe{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{font:500 .875rem/1 var(--fonte-texto);padding:6px 10px;border-radius:2px;background:var(--cor-f,var(--butter-100));border:1px solid var(--cor,var(--butter-300));color:var(--espresso-900)}
+.tag.formato{background:var(--fundo-2);border-color:var(--linha);color:var(--tinta-2)}
+.esp{flex:1}
+.acao{font:500 .875rem/1 var(--fonte-texto);letter-spacing:.08em;text-transform:uppercase;height:40px;padding:0 14px;border-radius:2px;border:1.5px solid var(--tinta);background:transparent;color:var(--tinta);cursor:pointer}
+.acao.on{background:var(--espresso-900);border-color:var(--espresso-900);color:var(--tinta-clara)}
+.vazio{text-align:center;color:var(--tinta-2);padding:48px 0}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:none;box-shadow:0 0 0 2px var(--fundo),0 0 0 4px var(--espresso-900)}
+
+/* bônus */
+.bonus-topo{padding:16px 0 8px}
+.bonus-topo h2{font-size:clamp(2rem,1.5rem + 2vw,3rem);line-height:1.1}
+.bonus-topo h2 em{color:var(--acento)}
+.bonus-topo p{color:var(--tinta-2);max-width:38rem;margin:8px 0 24px}
+.titulo{display:grid;grid-template-columns:48px 1fr auto;gap:12px 16px;align-items:start;padding:20px 0;border-bottom:1px solid var(--linha)}
+.titulo:first-of-type{border-top:1px solid var(--linha)}
+.titulo .n{font:500 2rem/1 var(--fonte-titulo);color:var(--acento)}
+.titulo h3{font-weight:500;font-size:1.5rem;line-height:1.2;margin:0 0 6px}
+.titulo p{margin:0;color:var(--tinta-2);font-size:.9875rem}
+.branco{display:inline-block;min-width:3.2em;border-bottom:1.5px solid var(--acento);margin:0 2px}
+
+/* fecho */
+footer{background:var(--espresso-900);color:var(--tinta-clara);padding:72px 0}
+footer .rotulo{color:var(--butter-300)}
+footer h2{font-size:clamp(2rem,1.5rem + 2vw,3rem);line-height:1.1;margin:12px 0 16px}
+footer h2 em{color:var(--terracota-300)}
+footer p{max-width:36rem;margin:0 0 18px;color:var(--tinta-clara)}
+footer p.destaque{font-size:1.1875rem;color:var(--butter-200)}
+footer b{font-weight:500;color:var(--butter-200)}
+footer .botao{margin-top:14px}
+.sobre{display:grid;grid-template-columns:minmax(6.5rem,15rem) 1fr;gap:clamp(24px,5vw,56px);align-items:start;max-width:60rem}
+.foto{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 8px 8px;border:3px solid var(--butter-200)}
+@media (max-width:640px){.sobre{grid-template-columns:30% 1fr;gap:16px}.foto{border-width:2px}}
+footer .botao{background:var(--butter-200);color:var(--espresso-950)}
+.botao{display:inline-flex;align-items:center;gap:14px;height:48px;padding:0 24px;border-radius:2px;background:var(--areia-100);color:var(--espresso-900);font:500 .9375rem/1 var(--fonte-texto);letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.botao svg{transition:transform 150ms var(--mola)}
+.botao:hover svg{transform:translateX(4px)}
+.credito{margin:48px 0 0;font-size:.875rem;color:var(--butter-300)}
+
+[hidden]{display:none!important}
+@media (max-width:1000px){.grade{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){.grade{grid-template-columns:1fr 1fr}.passos{grid-template-columns:1fr}.pags{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){
+  .grade{grid-template-columns:1fr}
+  .mini p{display:none}
+  .card{padding:20px}
+  .ferr{position:static}
+  .ferr .linha{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+  .chip{flex:0 0 auto}
+  .aba{padding:0 12px;font-size:.875rem}
+  .titulo{grid-template-columns:36px 1fr}
+  .titulo .acao{grid-column:2;justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.volta{color:var(--tinta-2);margin:40px 0 0}.volta a{color:var(--acento-texto)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="11.4 -6.0 1175.1 279.9" role="img" aria-label="Nutrition Studio"><path fill="#F9F7F2" d="M99.29-0.00L87.14-0.00L87.14 74.43L11.43-5.00L11.43 100L23.57 100L23.57 25.57L99.29 105L99.29-0.00ZM193.57-0.00L181.43-0.00L181.43 67.14Q181.43 74.57 183.79 80.86Q186.14 87.14 190.64 91.71Q195.14 96.29 201.43 98.86Q207.71 101.43 215.43 101.43L215.43 101.43Q223.14 101.43 229.43 98.86Q235.71 96.29 240.21 91.71Q244.71 87.14 247.07 80.86Q249.43 74.57 249.43 67.14L249.43 67.14L249.43-0.00L237.29-0.00L237.29 67.14Q237.29 77.43 231.71 83.71Q226.14 90 215.43 90L215.43 90Q204.71 90 199.14 83.71Q193.57 77.43 193.57 67.14L193.57 67.14L193.57-0.00ZM321.57-0.00L321.57 11.43L347.29 11.43L347.29 100L359.43 100L359.43 11.43L385.14 11.43L385.14-0.00L321.57-0.00ZM485.14-0.00L458.00-0.00L458.00 100L470.14 100L470.14 60.00L482.29 60.00L510.14 100L525.14 100L495.29 58.86Q499.14 58.00 502.57 56.29L502.57 56.29Q510.14 52.71 514.64 45.93Q519.14 39.14 519.14 30.00L519.14 30.00Q519.14 20.71 514.64 14.00Q510.14 7.29 502.50 3.64Q494.86-0.00 485.14-0.00L485.14-0.00ZM485.14 49.29L470.14 49.29L470.14 10.71L485.14 10.71Q491.57 10.71 496.50 13.00Q501.43 15.29 504.21 19.57Q507.00 23.86 507.00 30.00Q507.00 36.14 504.21 40.43Q501.43 44.71 496.50 47.00Q491.57 49.29 485.14 49.29L485.14 49.29ZM610.14-0.00L598.00-0.00L598.00 100L610.14 100L610.14-0.00ZM683.00-0.00L683.00 11.43L708.71 11.43L708.71 100L720.86 100L720.86 11.43L746.57 11.43L746.57-0.00L683.00-0.00ZM831.57-0.00L819.43-0.00L819.43 100L831.57 100L831.57-0.00ZM921.57 50.00L921.57 50.00Q921.57 38.71 926.50 29.86Q931.43 21.00 940.00 15.86Q948.57 10.71 959.43 10.71L959.43 10.71Q970.43 10.71 978.93 15.86Q987.43 21.00 992.36 29.86Q997.29 38.71 997.29 50.00L997.29 50.00Q997.29 61.29 992.36 70.14Q987.43 79 978.93 84.14Q970.43 89.29 959.43 89.29L959.43 89.29Q948.57 89.29 940.00 84.14Q931.43 79 926.50 70.14Q921.57 61.29 921.57 50.00ZM908.71 50.00L908.71 50.00Q908.71 60.86 912.50 70.29Q916.29 79.71 923.14 86.64Q930.00 93.57 939.29 97.50Q948.57 101.43 959.43 101.43L959.43 101.43Q970.43 101.43 979.64 97.50Q988.86 93.57 995.71 86.64Q1002.57 79.71 1006.36 70.29Q1010.14 60.86 1010.14 50.00L1010.14 50.00Q1010.14 39.00 1006.36 29.64Q1002.57 20.29 995.71 13.36Q988.86 6.43 979.64 2.50Q970.43-1.43 959.43-1.43L959.43-1.43Q948.57-1.43 939.29 2.50Q930.00 6.43 923.14 13.36Q916.29 20.29 912.50 29.64Q908.71 39.00 908.71 50.00ZM1175.14-0.00L1163.00-0.00L1163.00 74.43L1087.29-5.00L1087.29 100L1099.43 100L1099.43 25.57L1175.14 105L1175.14-0.00Z"/><path fill="#DCA586" d="M20.88 272.95L20.88 272.95Q17.03 272.95 14.23 270.76Q11.43 268.57 11.43 265.25L11.43 265.25Q11.43 261.23 13.27 259.21Q15.10 257.20 16.33 257.20Q17.55 257.20 18.87 258.16Q20.18 259.13 21.75 260.52L21.75 260.52Q23.68 261.93 26.04 263.24Q28.40 264.55 32.25 264.55L32.25 264.55Q36.98 264.55 39.78 261.14Q42.58 257.73 42.75 253.88L42.75 253.88Q42.75 250.03 41.44 245.56Q40.13 241.10 37.68 236.72L37.68 236.72Q35.40 232.53 33.92 228.76Q32.43 225 32.43 222.38L32.43 222.38Q32.43 217.30 35.14 212.84Q37.85 208.38 41.79 205.05Q45.73 201.72 49.58 199.89Q53.43 198.05 55.70 198.05Q57.98 198.05 60.25 199.36Q62.53 200.68 64.02 202.34Q65.50 204 65.50 205.22L65.50 205.22Q65.50 206.27 64.45 207.76Q63.40 209.25 62.00 210.47Q60.60 211.70 59.55 211.70L59.55 211.70Q58.68 211.70 57.80 210.82L57.80 210.82L55.88 208.90Q54.83 207.85 53.34 206.97Q51.85 206.10 49.40 206.10L49.40 206.10Q46.60 206.10 44.50 208.46Q42.40 210.82 42.40 214.68L42.40 214.68Q42.40 216.07 43.37 219.05Q44.33 222.03 45.64 225.18Q46.95 228.32 48.18 230.78L48.18 230.78Q50.10 234.28 51.77 239.61Q53.43 244.95 53.43 248.97L53.43 248.97Q53.43 254.22 50.37 258.60Q47.30 262.98 42.40 266.21Q37.50 269.45 31.82 271.20Q26.13 272.95 20.88 272.95ZM75.83 272.95L75.83 272.95Q74.43 272.95 72.68 271.81Q70.93 270.68 69.79 269.19Q68.65 267.70 68.65 266.48L68.65 266.48Q68.65 263.50 69.44 261.40Q70.23 259.30 71.10 256.68L71.10 256.68L87.73 209.95Q88.08 208.72 87.47 208.29Q86.85 207.85 85.98 207.85L85.98 207.85L78.98 207.50Q76.70 207.32 76.27 206.54Q75.83 205.75 75.83 205.05L75.83 205.05Q75.83 204.70 76.70 203.74Q77.58 202.77 78.89 201.81Q80.20 200.85 81.78 200.85L81.78 200.85L88.08 200.85Q90.00 200.85 90.70 200.24Q91.40 199.63 92.28 197.70L92.28 197.70L96.48 189.13Q97.18 187.72 99.10 185.89Q101.03 184.05 103.04 182.65Q105.05 181.25 105.93 181.25L105.93 181.25Q107.33 181.25 107.68 183.18Q108.03 185.10 107.33 186.85L107.33 186.85L102.78 198.57Q102.43 199.80 103.04 200.15Q103.65 200.50 105.05 200.50L105.05 200.50Q108.55 200.50 112.23 201.02Q115.90 201.55 118.18 201.90L118.18 201.90Q120.98 202.43 121.59 203.04Q122.20 203.65 122.20 204.52L122.20 204.52Q122.20 204.88 121.50 205.66Q120.80 206.45 118.88 206.63L118.88 206.63Q115.03 206.80 111.53 207.06Q108.03 207.32 104.18 207.50L104.18 207.50Q101.38 207.68 100.24 208.38Q99.10 209.07 98.75 210.13L98.75 210.13L83.18 253.18Q82.48 255.28 82.48 256.85Q82.48 258.43 83.44 259.30Q84.40 260.18 86.33 260.18L86.33 260.18Q88.78 260.18 91.58 258.43Q94.38 256.68 97.00 254.40Q99.63 252.13 101.38 250.38L101.38 250.38Q103.30 248.45 104.70 248.63Q106.10 248.80 106.10 249.85L106.10 249.85Q106.10 251.07 105.23 252.56Q104.35 254.05 102.95 255.63L102.95 255.63Q100.15 258.60 97.09 261.23Q94.03 263.85 90.79 266.04Q87.55 268.23 84.67 269.71Q81.78 271.20 79.50 272.07Q77.23 272.95 75.83 272.95ZM127.45 272.95L127.45 272.95Q125.53 272.95 123.52 271.29Q121.50 269.63 120.45 267.35Q119.40 265.07 119.93 263.68L119.93 263.68L138.30 219.40Q139.53 216.43 139.88 214.32L139.88 214.32Q140.05 212.93 139.53 212.40L139.53 212.40Q139.35 212.22 138.83 212.22L138.83 212.22Q137.95 212.22 135.94 213.63Q133.93 215.02 131.39 217.13Q128.85 219.22 126.23 221.50L126.23 221.50Q125.88 221.85 124.92 221.68Q123.95 221.50 123.95 220.97L123.95 220.97Q123.95 220.28 124.30 218.96Q124.65 217.65 126.05 215.72L126.05 215.72Q130.43 209.77 135.77 205.75Q141.10 201.72 145.92 199.54Q150.73 197.35 153.18 197.35L153.18 197.35Q154.05 197.35 155.19 198.31Q156.33 199.27 157.03 200.59Q157.73 201.90 157.03 203.13L157.03 203.13Q151.25 215.02 146.00 227.28Q140.75 239.53 135.50 251.43L135.50 251.43Q133.93 254.93 133.58 257.90L133.58 257.90Q133.40 260 134.10 260.70L134.10 260.70Q134.45 260.88 134.98 260.88L134.98 260.88Q136.73 260.88 140.23 257.90Q143.73 254.93 148.19 250.20Q152.65 245.47 157.55 240.05L157.55 240.05Q164.20 232.53 170.42 224.47Q176.63 216.43 181.18 209.95Q185.73 203.47 187.13 200.85L187.13 200.85Q188.00 199.10 189.23 198.57Q190.45 198.05 191.50 198.05Q192.55 198.05 193.60 199.10Q194.65 200.15 195.27 201.55Q195.88 202.95 195.35 204L195.35 204L172.95 255.45Q171.55 258.77 171.73 260.52Q171.90 262.27 173.48 262.27L173.48 262.27Q175.75 262.27 179.43 259.82Q183.10 257.38 186.95 254.14Q190.80 250.90 193.43 248.28L193.43 248.28Q193.60 248.10 193.95 248.10L193.95 248.10Q194.48 248.10 195.00 248.54Q195.53 248.97 195.53 249.68L195.53 249.68Q195.53 250.03 195.35 250.38L195.35 250.38L195.00 251.25Q194.65 251.78 194.22 252.47Q193.78 253.18 193.17 253.96Q192.55 254.75 191.68 255.80L191.68 255.80Q188.35 260 183.98 263.94Q179.60 267.88 174.62 270.41Q169.63 272.95 164.03 272.95L164.03 272.95Q161.75 272.95 159.92 269.98Q158.08 267 159.13 264.73L159.13 264.73Q161.58 259.48 164.38 253.53Q167.18 247.57 169.37 242.50Q171.55 237.43 172.43 234.97L172.43 234.97Q173.13 233.40 172.60 232.88L172.60 232.88Q172.43 232.70 172.25 232.70L172.25 232.70Q171.20 232.53 170.33 233.57L170.33 233.57Q161.23 243.55 154.23 250.99Q147.23 258.43 142.07 263.24Q136.90 268.05 133.32 270.50Q129.73 272.95 127.45 272.95ZM213.55 272.95L213.55 272.95Q208.48 272.95 205.33 269.45Q202.18 265.95 202.18 260.35L202.18 260.35Q202.18 253.70 205.07 245.47Q207.95 237.25 212.94 228.85Q217.93 220.45 224.23 213.27L224.23 213.27Q231.05 205.57 238.05 201.29Q245.05 197 250.65 197L250.65 197Q252.93 197 254.33 197.61Q255.73 198.22 260.63 201.38L260.63 201.38Q264.30 203.65 264.83 203.82L264.83 203.82Q265.00 204 265.00 204.18L265.00 204.18Q265.00 204.18 265.00 204.18L265.00 204.18Q265.35 204 265.70 202.95L265.70 202.95L277.43 163.57Q277.78 162.52 277.87 161.91Q277.95 161.30 278.04 161.04Q278.13 160.77 278.13 160.42L278.13 160.42L278.13 160.07Q278.13 158.15 277.08 157.01Q276.03 155.88 273.23 154.82L273.23 154.82Q269.38 153.42 268.68 153.16Q267.98 152.90 267.98 152.38L267.98 152.38Q267.98 151.15 269.38 150.45Q270.78 149.75 273.93 149.22L273.93 149.22Q276.55 148.88 279.27 148.44Q281.98 148 284.25 147.74Q286.53 147.47 288.10 147.30Q289.68 147.13 290.20 147.13L290.20 147.13Q292.30 147.13 292.30 149.57L292.30 149.57Q292.30 150.45 292.13 151.41Q291.95 152.38 291.60 153.60L291.60 153.60L263.25 251.78Q262.90 253.18 262.64 254.49Q262.38 255.80 262.38 257.20L262.38 257.20Q262.38 261.05 264.83 261.05L264.83 261.05Q267.10 261.05 270.25 259.39Q273.40 257.73 276.55 254.93Q279.70 252.13 281.98 248.97L281.98 248.97Q282.33 248.45 282.68 248.28Q283.03 248.10 283.38 248.10L283.38 248.10Q284.08 248.10 284.25 248.45L284.25 248.45Q284.60 248.80 284.43 249.50L284.43 249.50Q284.43 251.43 282.50 254.40Q280.58 257.38 277.43 260.61Q274.28 263.85 270.69 266.65Q267.10 269.45 263.78 271.20Q260.45 272.95 258.18 272.95L258.18 272.95Q256.25 272.95 254.50 271.81Q252.75 270.68 251.62 268.84Q250.48 267 250.48 265.07L250.48 265.07Q250.48 264.20 251.18 260.52L251.18 260.52Q251.53 258.60 252.23 255.71Q252.93 252.82 253.54 250.11Q254.15 247.40 254.50 246.18L254.50 246.18Q254.50 245.65 254.50 245.65Q254.50 245.65 254.33 246.18L254.33 246.18Q254.68 245.13 254.33 244.43L254.33 244.43Q254.15 244.25 253.80 244.25L253.80 244.25Q253.63 244.25 253.28 244.78L253.28 244.78Q241.20 260 232.10 266.48Q223.00 272.95 213.55 272.95ZM220.03 264.73L220.03 264.73Q224.75 264.73 230.35 261.31Q235.95 257.90 241.47 252.21Q246.98 246.53 251.62 239.70Q256.25 232.88 259.05 226.05Q261.85 219.22 261.85 213.45L261.85 213.45Q261.85 208.38 259.58 205.49Q257.30 202.60 253.10 202.60L253.10 202.60Q249.08 202.60 244.00 206.45Q238.93 210.30 233.68 216.60Q228.43 222.90 223.97 230.34Q219.50 237.78 216.79 245.13Q214.08 252.47 214.08 258.07L214.08 258.07Q214.08 261.93 215.39 263.32Q216.70 264.73 220.03 264.73ZM254.33 246.18L254.33 246.18Q254.33 246.35 254.33 246.53L254.33 246.53Q254.33 246.35 254.33 246.18ZM303.15 272.95L303.15 272.95Q300.18 272.95 298.25 271.02Q296.33 269.10 296.33 267L296.33 267Q296.33 266.30 296.42 265.60Q296.50 264.90 296.85 264.20L296.85 264.20Q304.03 249.68 308.93 236.81Q313.83 223.95 317.68 214.32L317.68 214.32Q318.20 212.93 317.68 212.57L317.68 212.57Q317.33 212.22 316.80 212.22L316.80 212.22Q315.93 212.22 313.39 213.19Q310.85 214.15 308.05 215.72Q305.25 217.30 303.15 218.88L303.15 218.88Q302.28 219.57 301.40 219.22Q300.53 218.88 300.53 218Q300.53 217.13 301.84 215.46Q303.15 213.80 305.52 211.70Q307.88 209.60 311.20 207.24Q314.53 204.88 318.47 202.51Q322.40 200.15 326.78 198.22L326.78 198.22Q328.35 197.52 329.93 198.57Q331.50 199.63 332.47 201.20Q333.43 202.77 333.08 203.65L333.08 203.65L311.73 254.22Q311.03 255.63 310.77 256.94Q310.50 258.25 310.50 259.30L310.50 259.30Q310.50 260.52 311.47 260.96Q312.43 261.40 313.30 261.40L313.30 261.40Q315.75 261.40 318.90 259.04Q322.05 256.68 325.64 253.26Q329.23 249.85 332.55 246.53L332.55 246.53Q332.90 246.18 333.25 246.18Q333.60 246.18 333.95 246.44Q334.30 246.70 334.30 247.05L334.30 247.05Q334.30 249.85 330.98 254.14Q327.65 258.43 322.67 262.71Q317.68 267 312.43 269.98Q307.18 272.95 303.15 272.95ZM338.50 180.72L338.50 180.72Q335.88 180.72 334.13 178.63Q332.38 176.52 332.38 173.90L332.38 173.90Q332.38 169.70 335.18 166.46Q337.98 163.22 342.18 163.22L342.18 163.22Q344.98 163.22 346.55 165.59Q348.13 167.95 348.13 170.75L348.13 170.75Q348.13 174.60 345.33 177.66Q342.53 180.72 338.50 180.72ZM358.45 272.95L358.45 272.95Q354.25 272.95 350.58 270.15Q346.90 267.35 344.72 262.80Q342.53 258.25 342.53 253.18L342.53 253.18Q342.53 244.95 345.77 235.41Q349.00 225.88 354.78 217.39Q360.55 208.90 368.17 203.47Q375.78 198.05 384.53 198.05L384.53 198.05Q393.28 198.05 398.09 204Q402.90 209.95 402.90 218.70L402.90 218.70Q402.90 226.57 399.75 235.94Q396.60 245.30 390.74 253.70Q384.88 262.10 376.74 267.52Q368.60 272.95 358.45 272.95ZM361.25 267.70L361.25 267.70Q365.45 267.70 369.74 264.02Q374.03 260.35 377.97 254.40Q381.90 248.45 384.97 241.28Q388.03 234.10 389.87 226.93Q391.70 219.75 391.70 213.80L391.70 213.80Q391.70 209.25 390.22 206.27Q388.73 203.30 384.18 203.30L384.18 203.30Q380.15 203.30 375.87 206.63Q371.58 209.95 367.64 215.55Q363.70 221.15 360.55 228.06Q357.40 234.97 355.57 242.41Q353.73 249.85 353.73 256.85L353.73 256.85Q353.73 262.63 355.74 265.16Q357.75 267.70 361.25 267.70Z"/><rect x="437.9" y="234.4" width="748.7" height="2.20" fill="#F9F7F2"/></svg></div>
+    <h1>18 ganchos <em>extras</em> pra você usar</h1>
+    <p class="lide">O presente de quem tem as 100 ideias de post</p>
+  </div>
+</header>
+
+<section class="como">
+  <div class="wrap">
+    <h2>Como usar os <em>ganchos</em></h2>
+    <p>Cada modelo tem a lacuna aberta pra você completar com um tema do seu nicho. Embaixo de cada um tem a explicação de como preencher.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div id="titulos"></div>
+  <p class="volta">Ainda não tem as 100 ideias de post? <a href="https://nutritionstudio.github.io/100-ideias-de-post/">Pegue aqui</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap sobre">
+    <img class="foto" src="raianne.jpg" alt="Raianne, nutricionista" width="600" height="600" loading="lazy">
+    <div>
+    <p class="rotulo">Sobre mim</p>
+    <h2>Prazer, me chamo <em>Raianne</em>.</h2>
+    <p class="destaque">Nutricionista desde 2014, com 12 anos de prática em atendimentos e mais de 20 infoprodutos próprios.</p>
+    <p>Desenvolvo sistemas, ferramentas interativas e produtos digitais pensados pra nutri atender e vender com mais estrutura. Hoje, já são mais de 500 nutris ao redor do mundo.</p>
+    <p>E foi assim que nasceu o <b>Nutrition Studio</b>: uma plataforma onde você encontra tudo em um lugar só, desde materiais e ferramentas interativas até criação de conteúdo e expansão do seu negócio. Tudo pronto e editável pra quando você precisar.</p>
+    <!-- BOTÃO DO NUTRITION STUDIO: volta quando tiver o link
+    <a class="botao" href="{{LINK_STUDIO}}">Conhecer o Nutrition Studio <svg width="40" height="12" viewBox="0 0 40 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M0 6h38M33 1l5 5-5 5"/></svg></a>
+    -->
+    <p class="credito">© Nutrition Studio</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const TITULOS=[
+["É por isso que você não ___","Complete com algo que a pessoa quer muito conquistar e explique o que está impedindo."],
+["O que ninguém te conta sobre ___","Revele o ouro sobre algo do seu nicho que o público busca muito."],
+["X passos para você fazer / conquistar / ganhar ___","Mostre um passo a passo prático para algo que a sua cliente deseja alcançar."],
+["Como fazer ___ em X ___","Complete com algo que a pessoa deseja conquistar e um tempo ou um número de passos para isso."],
+["É isso que acontece quando você ___","Revele um erro, ou algo que o seu público precisa conquistar, e o que vem depois."],
+["Tudo que você precisa saber sobre ___","Mostre algo sobre o que o seu público tem muita curiosidade."],
+["Tudo que você precisa saber antes de ___","Revele o que a pessoa precisa saber antes de tomar uma decisão ou uma atitude."],
+["X coisas que todo mundo que quer ___ deveria saber","Complete com algo que a sua audiência quer muito."],
+["O que ___ pode te ensinar sobre ___","Ótimo pra fazer analogias com o que está acontecendo agora, com a cultura pop, e aproveitar o momento."],
+["Os melhores apps / sites para ___","Dê dicas de apps relacionados ao seu nicho e que sejam úteis pra sua audiência."],
+["O guia completo para ___","Liste o caminho das pedras pra resolver um pequeno problema da sua audiência."],
+["X erros que você comete quando ___","Revele alguns erros que a sua audiência pode estar cometendo."],
+["5 erros que eu cometi quando ___ e você não deve fazer","Gera conexão ao mostrar a sua vulnerabilidade e, ao mesmo tempo, autoridade: você identificou esses erros e ajuda outras pessoas a não cometerem."],
+["Fazer ___ me ajudou a atingir ___","Mostre um marco seu e ajude a sua audiência a fazer o mesmo. Só com algo que aconteceu de verdade."],
+["Como sair de ___ e ___ em ___","Faça o seu público visualizar como sair de uma situação em que está insatisfeito para algo que quer, em um determinado tempo."],
+["O que eu descobri quando ___","Reforça a sua autoridade e a sua experiência."],
+["Como dominar ___ para ___","Cite um medo que a sua audiência precisa enfrentar pra conquistar algo que deseja."],
+["Cronograma completo para ___","Passe uma receita de bolo pra sua audiência."]
+];
+const $=id=>document.getElementById(id);
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+async function copia(txt){
+  try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(txt);return true}}catch(e){}
+  const ta=document.createElement("textarea");ta.value=txt;ta.setAttribute("readonly","");
+  ta.style.cssText="position:fixed;top:0;left:0;width:1px;height:1px;opacity:0";
+  document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,txt.length);
+  let ok=false;try{ok=document.execCommand("copy")}catch(e){}
+  ta.remove();return ok;
+}
+function botaoCopia(txt,rot){const b=el("button","acao",rot);b.type="button";
+  b.onclick=async()=>{b.textContent=(await copia(txt))?"Copiado":"Selecione e copie";setTimeout(()=>b.textContent=rot,1500)};return b}
+
+const tb=$("titulos");
+TITULOS.forEach(([t,e],i)=>{
+  const r=el("div","titulo");r.appendChild(el("span","n",String(i+1).padStart(2,"0")));
+  const tx=el("div");const h=el("h3");
+  t.split(/(___)/).forEach(p=>{if(!p)return;h.appendChild(p==="___"?el("span","branco","\u00a0"):document.createTextNode(p))});
+  tx.appendChild(h);tx.appendChild(el("p",null,e));r.appendChild(tx);
+  r.appendChild(botaoCopia(t,"Copiar"));tb.appendChild(r);
+});
+</script>
+</body>
+</html>
